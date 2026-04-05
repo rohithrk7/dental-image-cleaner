@@ -57,7 +57,7 @@ export default function Home() {
     formData.append('file', file);
 
     try {
-      const response = await fetch('http://localhost:8000/api/process-image', {
+      const response = await fetch('https://dental-image-cleaner.onrender.com/api/process-image', {
         method: 'POST',
         body: formData,
       });
